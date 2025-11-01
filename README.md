@@ -1,26 +1,35 @@
-## Hi 👋, my name is Gamze Nur
+## 👋 Hi, I’m Gamze Nur
 
-<img align="right" src="https://github.com/pinhanderler/pinhanderler/blob/main/developer.gif" alt="Hola Coders" width="500" height="350"/> 
+<img align="right" src="https://github.com/pinhanderler/pinhanderler/blob/main/developer.gif" alt="Data Engineer & Scientist" width="450" height="350"/>
 
-##### I am a Java Developer and I am interested in QA 
+I am a **Data Engineer & Data Scientist** with a strong background in Java development, Python, and data-focused applications. I have experience in building scalable data pipelines, ETL workflows, and analytics solutions. Passionate about turning data into actionable insights.  
 
-- 👨‍💻 All of my projects are available [here](https://github.com/pinhanderler?tab=repositories). Look for **non-archived** and **non-private** ones.  
-- 🔭 I’m currently working on [Googol](https://github.com/GuboxTR/Googol).  
-- 🌱 I’m currently learning interesting things.  
-- 💬 Ask me about **Java, ReactJS, Selenium, HTML, C++, C#, Python**  
-- 📫 How to reach me: **pinhanderler@gmail.com**  
-- 😄 My nicknames: **@pinhanderler** and **@guboxtr**  
-- ⚡ Fun fact: I paint at times!  
-- 🎵 I love _Sezen Aksu_ 🎶  
-- ⭐ My best projects:  
-  [Googol](https://github.com/pinhanderler/Googol),  
-  [Gubox](https://github.com/pinhanderler/gubox),  
-  [Metro](https://github.com/pinhanderler/Metro),  
-  [Body Mass Index Calculator](https://github.com/pinhanderler/body-mass-index-calculator),  
-  [Snake Game](https://github.com/pinhanderler/SnakeGame),  
-  [Calculator App](https://github.com/pinhanderler/CalculatorApp).  
+### 🚀 Current Work
+- 🔭 Currently contributing to [Googol](https://github.com/GuboxTR/Googol) – a data processing and analytics project.  
+- 🌱 Actively learning **advanced data engineering, machine learning, and cloud technologies**.  
 
-##### Online Presence
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg" alt="github" height="40"/>](https://github.com/pinhanderler)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="instagram" height="40"/>](https://www.instagram.com/pinhanderler)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin" height="40"/>](https://www.linkedin.com/in/gamzenuruzunlu/)
+### 💻 Skills
+- **Programming & Tools:** Java, Python, C++, C#, SQL, Shell Scripting  
+- **Data Technologies:** Pandas, NumPy, Spark, Hadoop, Airflow, ETL pipelines  
+- **Web & App Development:** ReactJS, HTML, Flask/Django  
+- **Testing & QA:** Selenium, Unit Testing, Automation  
+
+### 📁 Projects
+Some of my notable projects:  
+- [Googol](https://github.com/GuboxTR/Googol) – Data processing & analytics  
+- [Gubox](https://github.com/pinhanderler/gubox) – Data-centric platform  
+- [Metro](https://github.com/pinhanderler/Metro) – Transport analytics project  
+- [Body Mass Index Calculator](https://github.com/pinhanderler/body-mass-index-calculator) – Algorithmic tool  
+- [Snake Game](https://github.com/pinhanderler/SnakeGame) – Fun programming project  
+- [Calculator App](https://github.com/pinhanderler/CalculatorApp) – UI and logic integration  
+
+### 📫 Contact
+- **Email:** pinhanderler@gmail.com  
+- **GitHub:** [@pinhanderler](https://github.com/pinhanderler)  
+- **Instagram:** [@pinhanderler](https://www.instagram.com/pinhanderler)  
+- **LinkedIn:** [Gamze Nur](https://www.linkedin.com/in/gamzenuruzunlu/)  
+
+### ⚡ Fun Facts
+- Occasionally **paint and create art**.  
+- Favorite music: **Sezen Aksu** 🎵  
+- Nicknames: **@pinhanderler**, **@guboxtr**  
