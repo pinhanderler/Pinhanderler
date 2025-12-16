@@ -2,7 +2,7 @@
 
 <img align="right" src="https://github.com/pinhanderler/pinhanderler/blob/main/developer.gif" alt="Data Engineer & Scientist" width="450" height="350"/>
 
-I am a **Data Engineer & Data Scientist** with a strong background in Java development, Python, and data-focused applications. I have experience in building scalable data pipelines, ETL workflows, and analytics solutions. Passionate about turning data into actionable insights.  
+I'm a **Data Engineer & Data Scientist** with a strong background in Java development, Python, and data-focused applications. I have experience in building scalable data pipelines, ETL workflows, and analytics solutions. Passionate about turning data into actionable insights.  
 
 ### 🚀 Current Work
 - 🔭 Currently contributing to [Googol](https://github.com/GuboxTR/Googol) – a data processing and analytics project.  
