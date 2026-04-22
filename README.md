@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:c9407a,100:ff6ec7&height=130&section=header&text=&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=FF6EC7&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Gamze+Nur+%F0%9F%91%8B;Data+Engineer+%7C+Pipeline+Architect;Microsoft+Fabric+%7C+Azure+%7C+PySpark;Turning+raw+data+into+real+insights+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=FF6EC7&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Gamze+Nur+%F0%9F%91%8B;Data+Engineer+%7C+Pipeline+Architect;Microsoft+Fabric+%7C+Azure+%7C+PySpark;Motopp+IT+Traineeship+%F0%9F%9A%80;Turning+raw+data+into+real+insights+%E2%9C%A8" alt="Typing SVG" />
 
 <br/>
 
@@ -18,12 +18,14 @@
 
 ### 👩‍💻 About Me
 
-I'm a **Data Engineer** based in the Netherlands, specializing in scalable data pipelines, ETL workflows, and end-to-end analytics on modern cloud platforms.
+I am a **Data Engineer** based in the Netherlands, specializing in scalable data pipelines, ETL workflows, and end-to-end analytics on modern cloud platforms.
 
 I believe good data engineering is invisible — pipelines just work, data is always fresh, and insights are always ready.
-
-- 🔭 Currently working on **[Amazon Sales Analysis](https://github.com/pinhanderler/Amazon_sales_analysis_spark_s3)** — PySpark & AWS S3
-- 🌱 Deep-diving into **Microsoft Fabric IQ** & **AI-driven pipelines**
+ 
+- 🐍 Learning Python at **[ASML & Microsoft CodeMaster]** — ASML & Microsoft partner program *(Apr – Jun 2026)*
+- 🚀 **We'REHERE IT ACADEMY & Apis Academy** Data Engineering Training with Microsoft Fabric & Power BI program
+- 🔭 Working on **[Amazon Sales Analysis](https://github.com/pinhanderler/Amazon_sales_analysis_spark_s3)** — PySpark & AWS S3
+- 🌱 Deep-diving into **Microsoft Fabric** & **AI-driven pipelines**
 - 🌍 Based in **Veldhoven, Noord-Brabant** · Open to remote opportunities
 - 🎨 Occasional painter · 📷 Analogue & digital photographer
 - 🎵 Powered by **Sezen Aksu** on repeat
@@ -40,19 +42,19 @@ I believe good data engineering is invisible — pipelines just work, data is al
 
 ![Python](https://img.shields.io/badge/Python-6e40c9?style=for-the-badge&logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-c9407a?style=for-the-badge&logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-6e40c9?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-c9407a?style=for-the-badge&logo=docker&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-6e40c9?style=for-the-badge&logo=postgresql&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-c9407a?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-6e40c9?style=for-the-badge&logo=docker&logoColor=white)
 
 **Cloud & Platforms**
 
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-6e40c9?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-c9407a?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-6e40c9?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-c9407a?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-6e40c9?style=for-the-badge&logo=databricks&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-c9407a?style=for-the-badge&logo=databricks&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-6e40c9?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-**Visualization & Quality**
+**Visualization & Tools**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-c9407a?style=for-the-badge&logo=powerbi&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-6e40c9?style=for-the-badge&logo=pandas&logoColor=white)
@@ -87,7 +89,7 @@ I believe good data engineering is invisible — pipelines just work, data is al
 [![SmartCityData](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=SmartCityData&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/SmartCityData)
 
 [![DataEngineeringJourney](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=DataEngineeringJourney&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/DataEngineeringJourney)
-[![Python-Module](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=Python-Module&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/Python-Module)
+[![PythonModule](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=PythonModule&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/PythonModule)
 
 </div>
 
@@ -95,8 +97,20 @@ I believe good data engineering is invisible — pipelines just work, data is al
 |---------|-------------|-------|
 | [🛒 Amazon Sales Analysis](https://github.com/pinhanderler/Amazon_sales_analysis_spark_s3) | Large-scale sales data processing with PySpark & AWS S3 | PySpark, S3, Jupyter |
 | [🏙️ Smart City Data](https://github.com/pinhanderler/SmartCityData) | Urban data analytics & visualization | Python, Jupyter |
-| [🗺️ Data Engineering Journey](https://github.com/pinhanderler/DataEngineeringJourney) | End-to-end data engineering projects & learning path | Python |
-| [🐍 Python Module](https://github.com/pinhanderler/Python-Module) | Python course materials — ASML & Microsoft CodeMaster | Markdown |
+| [🗺️ Data Engineering Journey](https://github.com/pinhanderler/DataEngineeringJourney) | End-to-end data engineering projects & SQL/Python notes | Python, SQL |
+| [🐍 Python Module](https://github.com/pinhanderler/PythonModule) | Python course notes — ASML & Microsoft CodeMaster (TR/EN) | Markdown |
+| [🗄️ SQL Notes](https://github.com/pinhanderler/DataEngineeringJourney/tree/main/SQL-Notes) | 9-day SQL course notes — We'REHERE IT ACADEMY 2025-2026 (TR/EN) | SQL, Markdown |
+
+---
+
+## 🎓 Training & Programs
+
+| Program | Organization | Period |
+|---------|-------------|--------|
+| 🚀 **Motopp IT Traineeship** | Motopp | 2026 |
+| 🐍 **Python Instructor** | ASML & Microsoft CodeMaster | 2026 |
+| ☁️ **Microsoft Fabric & Azure** | ApisAcademy | 2025–2026 |
+| 🗄️ **Full Stack Java Developer** | TechProEd Summer | 2020 |
 
 ---
 
@@ -106,8 +120,7 @@ I believe good data engineering is invisible — pipelines just work, data is al
 
 [![Email](https://img.shields.io/badge/Email-pinhanderler@gmail.com-c9407a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinhanderler@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gamzenuruzunlu-6e40c9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gamzenuruzunlu/)
-[![Instagram](https://img.shields.io/badge/Instagram-@pinhanderler-c9407a?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pinhanderler)
-[![GitHub](https://img.shields.io/badge/GitHub-@pinhanderler-6e40c9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinhanderler)
+[![GitHub](https://img.shields.io/badge/GitHub-@pinhanderler-c9407a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinhanderler)
 
 </div>
 
