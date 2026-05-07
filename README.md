@@ -7,21 +7,19 @@
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=pinhanderler&color=c9407a&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/pinhanderler)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6e40c9?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gamzenuruzunlu/)
-[![GitHub followers](https://img.shields.io/github/followers/pinhanderler?style=for-the-badge&color=c9407a&logo=github)](https://github.com/pinhanderler)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6e40c9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gamzenuruzunlu/)
+[![GitHub followers](https://img.shields.io/github/followers/pinhanderler?style=for-the-badge&color=c9407a&logo=github&logoColor=white)](https://github.com/pinhanderler)
 
 </div>
 
 ---
-
-<img align="right" src="https://github.com/pinhanderler/pinhanderler/blob/main/developer.gif" alt="Data Engineer" width="370" height="280"/>
 
 ### 👩‍💻 About Me
 
 I am a **Data Engineer** based in the Netherlands, specializing in scalable data pipelines, ETL workflows, and end-to-end analytics on modern cloud platforms.
 
 I believe good data engineering is invisible — pipelines just work, data is always fresh, and insights are always ready.
- 
+
 - 🐍 Learning Python at **[ASML & Microsoft CodeMaster]** — ASML & Microsoft partner program *(Apr – Jun 2026)*
 - 🚀 **We'REHERE IT ACADEMY & Apis Academy** Data Engineering Training with Microsoft Fabric & Power BI program
 - 🔭 Working on **[Amazon Sales Analysis](https://github.com/pinhanderler/Amazon_sales_analysis_spark_s3)** — PySpark & AWS S3
@@ -29,8 +27,6 @@ I believe good data engineering is invisible — pipelines just work, data is al
 - 🌍 Based in **Veldhoven, Noord-Brabant** · Open to remote opportunities
 - 🎨 Occasional painter · 📷 Analogue & digital photographer
 - 🎵 Powered by **Sezen Aksu** on repeat
-
-<br clear="right"/>
 
 ---
 
@@ -70,8 +66,17 @@ I believe good data engineering is invisible — pipelines just work, data is al
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pinhanderler&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pinhanderler&layout=compact&theme=synthwave&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pinhanderler&theme=monokai" width="100%" alt="Profile Summary"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pinhanderler&theme=monokai" height="180em" alt="Repos per Language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pinhanderler&theme=monokai" height="180em" alt="Most Commit Language"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pinhanderler&theme=monokai" height="180em" alt="Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pinhanderler&theme=monokai&utcOffset=1" height="180em" alt="Productive Time"/>
 
 <br/>
 
@@ -83,16 +88,6 @@ I believe good data engineering is invisible — pipelines just work, data is al
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-[![Amazon Sales](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=Amazon_sales_analysis_spark_s3&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/Amazon_sales_analysis_spark_s3)
-[![SmartCityData](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=SmartCityData&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/SmartCityData)
-
-[![DataEngineeringJourney](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=DataEngineeringJourney&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/DataEngineeringJourney)
-[![PythonModule](https://github-readme-stats.vercel.app/api/pin/?username=pinhanderler&repo=PythonModule&theme=synthwave&hide_border=true)](https://github.com/pinhanderler/PythonModule)
-
-</div>
-
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [🛒 Amazon Sales Analysis](https://github.com/pinhanderler/Amazon_sales_analysis_spark_s3) | Large-scale sales data processing with PySpark & AWS S3 | PySpark, S3, Jupyter |
@@ -100,6 +95,8 @@ I believe good data engineering is invisible — pipelines just work, data is al
 | [🗺️ Data Engineering Journey](https://github.com/pinhanderler/DataEngineeringJourney) | End-to-end data engineering projects & SQL/Python notes | Python, SQL |
 | [🐍 Python Module](https://github.com/pinhanderler/PythonModule) | Python course notes — ASML & Microsoft CodeMaster (TR/EN) | Markdown |
 | [🗄️ SQL Notes](https://github.com/pinhanderler/DataEngineeringJourney/tree/main/SQL-Notes) | 9-day SQL course notes — We'REHERE IT ACADEMY 2025-2026 (TR/EN) | SQL, Markdown |
+| [📊 Waggle Power BI](https://github.com/pinhanderler/Waggle-PowerBI) | Power BI dashboard project | Power BI |
+| [🤖 CRM Project](https://github.com/pinhanderler/CRM_Project) | CRM automation & data workflows | Python |
 
 ---
 
@@ -118,9 +115,9 @@ I believe good data engineering is invisible — pipelines just work, data is al
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-pinhanderler@gmail.com-c9407a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinhanderler@gmail.com)
+[![Email](https://img.shields.io/badge/Email-pinhanderler%40gmail.com-c9407a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinhanderler@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gamzenuruzunlu-6e40c9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gamzenuruzunlu/)
-[![GitHub](https://img.shields.io/badge/GitHub-@pinhanderler-c9407a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinhanderler)
+[![GitHub](https://img.shields.io/badge/GitHub-%40pinhanderler-c9407a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pinhanderler)
 
 </div>
 
