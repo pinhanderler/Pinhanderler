@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:c9407a,100:ff6ec7&height=130&section=header&text=&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=FF6EC7&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Gamze+Nur+%F0%9F%91%8B;Data+Engineer+%7C+Pipeline+Architect;Microsoft+Fabric+%7C+Azure+%7C+PySpark;Motopp+IT+Traineeship+%F0%9F%9A%80;Turning+raw+data+into+real+insights+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=FF6EC7&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Gamze+Nur+%F0%9F%91%8B;Data+Engineer+%7C+Pipeline+Architect;Microsoft+Fabric+%7C+Azure+%7C+PySpark;Turning+raw+data+into+real+insights+%E2%9C%A8" alt="Typing SVG" />
 
 <br/>
 
@@ -104,7 +104,6 @@ I believe good data engineering is invisible — pipelines just work, data is al
 
 | Program | Organization | Period |
 |---------|-------------|--------|
-| 🚀 **Motopp IT Traineeship** | Motopp | 2026 |
 | 🐍 **Python Instructor** | ASML & Microsoft CodeMaster | 2026 |
 | ☁️ **Microsoft Fabric & Azure** | ApisAcademy | 2025–2026 |
 | 🗄️ **Full Stack Java Developer** | TechProEd Summer | 2020 |
